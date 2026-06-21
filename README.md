@@ -3,10 +3,10 @@
 > Tiny, **isomorphic** UUID toolkit — crypto `v4` and **time-ordered `v7`**, plus `validate`, `version`, `parse`, and `stringify`. **Zero dependencies**.
 
 [![CI](https://github.com/trananhtung/uuidkit/actions/workflows/ci.yml/badge.svg)](https://github.com/trananhtung/uuidkit/actions/workflows/ci.yml)
-[![npm version](https://img.shields.io/npm/v/uuidkit.svg)](https://www.npmjs.com/package/uuidkit)
-[![bundle size](https://img.shields.io/bundlephobia/minzip/uuidkit)](https://bundlephobia.com/package/uuidkit)
-[![types](https://img.shields.io/npm/types/uuidkit.svg)](https://www.npmjs.com/package/uuidkit)
-[![license](https://img.shields.io/npm/l/uuidkit.svg)](./LICENSE)
+[![npm version](https://img.shields.io/npm/v/@billdaddy/uuidkit.svg)](https://www.npmjs.com/package/@billdaddy/uuidkit)
+[![bundle size](https://img.shields.io/bundlephobia/minzip/@billdaddy/uuidkit)](https://bundlephobia.com/package/@billdaddy/uuidkit)
+[![types](https://img.shields.io/npm/types/@billdaddy/uuidkit.svg)](https://www.npmjs.com/package/@billdaddy/uuidkit)
+[![license](https://img.shields.io/npm/l/@billdaddy/uuidkit.svg)](./LICENSE)
 
 You need a UUID and you need it to work in Node, the browser, and the edge — and
 increasingly you want **v7**, the time-ordered format that makes great database
@@ -14,7 +14,7 @@ keys. `uuidkit` does both `v4` and `v7` over the Web Crypto RNG, with the
 validate/parse helpers you reach for. **Zero dependencies**.
 
 ```ts
-import { v4, v7 } from "uuidkit";
+import { v4, v7 } from "@billdaddy/uuidkit";
 
 v4(); // "f47ac10b-58cc-4372-a567-0e02b2c3d479"  (random)
 v7(); // "018f8e7a-1c2d-7abc-8def-0123456789ab"  (time-ordered, sortable)
@@ -34,14 +34,14 @@ v7(); // "018f8e7a-1c2d-7abc-8def-0123456789ab"  (time-ordered, sortable)
 ## Install
 
 ```bash
-npm install uuidkit
-# or: pnpm add uuidkit  /  yarn add uuidkit  /  bun add uuidkit
+npm install @billdaddy/uuidkit
+# or: pnpm add @billdaddy/uuidkit  /  yarn add @billdaddy/uuidkit  /  bun add @billdaddy/uuidkit
 ```
 
 ## Generate
 
 ```ts
-import { v4, v7 } from "uuidkit";
+import { v4, v7 } from "@billdaddy/uuidkit";
 
 v4();          // random UUID v4
 v7();          // UUID v7 for "now"
@@ -59,7 +59,7 @@ strings sort chronologically:
 ## Validate & inspect
 
 ```ts
-import { validate, version } from "uuidkit";
+import { validate, version } from "@billdaddy/uuidkit";
 
 validate("f47ac10b-58cc-4372-a567-0e02b2c3d479"); // true
 validate("not-a-uuid");                            // false
@@ -73,7 +73,7 @@ NIL and MAX UUIDs.
 ## Bytes
 
 ```ts
-import { parse, stringify, NIL, MAX } from "uuidkit";
+import { parse, stringify, NIL, MAX } from "@billdaddy/uuidkit";
 
 parse("00000000-0000-0000-0000-000000000000"); // Uint8Array(16)
 stringify(bytes);                               // canonical 8-4-4-4-12 string
