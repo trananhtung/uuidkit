@@ -1,6 +1,6 @@
 {
   "name": "@billdaddy/uuidkit",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Tiny, isomorphic UUID toolkit — crypto v4 and time-ordered v7, plus validate, version, parse, and stringify. Zero dependencies.",
   "keywords": [
     "uuid",
